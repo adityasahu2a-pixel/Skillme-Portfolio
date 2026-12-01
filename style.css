@@ -102,6 +102,8 @@ header {
     height: 220px;
     object-fit: cover;
     border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #2563eb;
 }
 
 /* Common Sections */
