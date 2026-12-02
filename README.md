@@ -1,29 +1,25 @@
 
-# My Personal Portfolio Website
+# Modern Interactive Portfolio & DevStudio
 
 ## About
-This is my personal portfolio website created as part of my SkillMe Web Development Internship.
-
-## Technologies Used
-- HTML
-- CSS
-- JavaScript
+This is my personal portfolio website built using HTML, CSS, and JavaScript.
 
 ## Features
-- Home Section
-- About Me Section
-- Projects Section
-- Contact Section
-- Responsive Design
-- Dark Mode
-- Accessibility Improvements
+- Responsive Portfolio Design
+- Mobile Navigation Menu
+- Dynamic Project Cards
+- Live GitHub Repositories using GitHub API
+- Dark Mode and Light Mode
+- Theme preference saved using LocalStorage
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- GitHub API
+
+## GitHub
+https://github.com/adityasahu2a-pixel
 
 ## Live Website
 https://adityasahu2a-pixel.github.io/Skillme-Portfolio/
-
-## GitHub Repository
-https://github.com/adityasahu2a-pixel/Skillme-Portfolio
-
-## Author
-Aditya Sahu
-CSE AI/ML Student
