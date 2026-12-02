@@ -468,3 +468,95 @@ html {
         display: flex;
     }
 }
+
+/* GitHub Repositories Section */
+
+#github-repos {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#repos-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+#repos-container .project-card {
+    background-color: white;
+    color: #222;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+#repos-container .project-card a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hamburger Menu */
+
+.menu-toggle {
+    display: none;
+    font-size: 25px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
+
+/* Week 3 Dark Mode */
+
+body.dark {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body.dark .navbar {
+    background-color: #222222;
+}
+
+body.dark .navbar a {
+    color: #ffffff;
+}
+
+body.dark .about,
+body.dark .contact,
+body.dark #github-repos {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+body.dark .project-card {
+    background-color: #222222;
+    color: #ffffff;
+}
+
+body.dark p {
+    color: #dddddd;
+}

@@ -24,18 +24,24 @@
     <section id="home" class="home">
         <div class="home-content">
             <p class="welcome">WELCOME TO MY PORTFOLIO</p>
-<nav class="navbar">
-<button class="menu-toggle">☰</button>
 
-<div class="nav-links">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-</div>
-    
+<nav class="navbar">
+
+    <button class="menu-toggle" id="menu-toggle">
+        ☰
+    </button>
+
+    <div class="nav-links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <button id="theme-toggle">🌙 Dark Mode</button>
 
 </nav>
+
             <h1>Hi, I'm Aditya Sahu</h1>
 
             <h2>CSE AI/ML Student</h2>
@@ -79,6 +85,7 @@
         <h2>My Projects</h2>
 
         <div class="project-container">
+            <div class="projects-container" id="projects-container"></div>
 
             <div class="project-card">
                 <h3>Personal Portfolio</h3> 
@@ -123,6 +130,15 @@
 
 <!-- Projects Section -->
 <section id="projects">
+
+<section id="github-repos">
+    <h2>My GitHub Repos</h2>
+
+    <div id="repos-container">
+        <p>Loading...</p>
+    </div>
+</section>
+
     
 </section>
 
@@ -172,6 +188,6 @@
         <p>© 2026 Aditya Sahu. All Rights Reserved.</p>
     </footer>
 
-<script src="script.js"></script>
+<script src="script.js" defer></script>
 </body>
 </html>
