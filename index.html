@@ -16,18 +16,7 @@
 
     <!-- Header -->
     <header>
-        <nav class="navbar">
-            <h2 class="logo">Aditya.</h2>
-
-            <button id="theme-toggle">🌙 Dark Mode</button>
-
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+        
     </header>
 
     <!-- Home Section -->
@@ -35,7 +24,20 @@
     <section id="home" class="home">
         <div class="home-content">
             <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+<nav class="navbar">
 
+    <button class="menu-toggle" id="menu-toggle">
+        ☰
+    </button>
+
+    <div class="nav-links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+</nav>
             <h1>Hi, I'm Aditya Sahu</h1>
 
             <h2>CSE AI/ML Student</h2>
@@ -99,13 +101,20 @@
             </div>
 
             <div class="project-card">
-                <h3>Matrix Addition</h3>
+                <h3>Weather App</h3>
                 <p>
-                    A C programming project to
-                    perform matrix addition.
+                    A simple weather application built
+                    using JavaScript and OpenWeatherMap API.
                 </p>
-                <span>C Programming</span>
+                <span>JavaScript</span>
             </div>
+        </div>
+
+        <div class="filter-buttons">
+            <button onclick="filterProjects('All')">All</button>
+            <button onclick="filterProjects('HTML/CSS')">HTML/CSS</button>
+            <button onclick="filterProjects('JavaScript')">JavaScript</button>
+        </div>
 
         </div>
     </section>
