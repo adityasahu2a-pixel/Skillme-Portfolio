@@ -76,3 +76,11 @@ function filterProjects(category) {
         renderProjects(filteredProjects);
     }
 }
+// Hamburger Menu
+
+const menuButton = document.querySelector(".menu-toggle");
+const menuLinks = document.querySelector(".nav-links");
+
+menuButton.onclick = function () {
+    menuLinks.classList.toggle("active");
+};
